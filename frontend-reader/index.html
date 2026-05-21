@@ -11,6 +11,38 @@
     />
   </head>
   <body>
+    <!-- Place this right at the top of your public body tag -->
+    <nav
+      class="blog-nav"
+      style="
+        background: #f4f4f4;
+        padding: 1rem;
+        margin-bottom: 2rem;
+        border-bottom: 1px solid #ddd;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      "
+    >
+      <span style="font-weight: bold; color: #333">📖 Public Reader View</span>
+
+      <!-- 💡 LINK DIRECTING TO YOUR ADMIN COMPOSER INDEX.HTML -->
+      <a
+        href="../frontend-admin/index.html"
+        id="admin-gateway-btn"
+        style="
+          background: #0066cc;
+          color: white;
+          padding: 0.5rem 1rem;
+          text-decoration: none;
+          border-radius: 4px;
+          font-weight: bold;
+          font-size: 0.9rem;
+        "
+      >
+        Go to Admin Dashboard &rarr;
+      </a>
+    </nav>
     <h1>Welcome to My Blog</h1>
     <div id="posts-container">Loading articles...</div>
     <script src="script.js"></script>
