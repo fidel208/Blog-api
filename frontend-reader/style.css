@@ -1,0 +1,22 @@
+body {
+  font-family: system-ui, sans-serif;
+  max-width: 800px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+  line-height: 1.6;
+}
+.post-card {
+  border-bottom: 1px solid #eee;
+  padding: 1.5rem 0;
+}
+.post-title {
+  color: #222;
+  text-decoration: none;
+}
+.post-title:hover {
+  color: #0066cc;
+}
+.meta {
+  color: #666;
+  font-size: 0.9rem;
+}

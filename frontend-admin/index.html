@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Admin dashboard</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h1>Blog Management Dashboard</h1>
+
+    <!-- LOGIN PANEL -->
+    <div id="login-view" style="display: none">
+      <h2>Author Login</h2>
+      <form id="login-form">
+        <div class="form-group">
+          <label>Username</label>
+          <input type="text" id="username" required />
+        </div>
+        <div class="form-group">
+          <label>Password</label>
+          <input
+            type="password"
+            id="password"
+            required
+            style="width: 100%; padding: 0.5rem; box-sizing: border-box"
+          />
+        </div>
+        <button type="submit">Log In</button>
+      </form>
+    </div>
+
+    <!-- DASHBOARD CONTROL PANEL -->
+    <div id="dashboard-view" style="display: none">
+      <h2>Create a New Post</h2>
+      <form id="post-form">
+        <div class="form-group">
+          <label>Title</label>
+          <input type="text" id="post-title" required />
+        </div>
+        <div class="form-group">
+          <label>Content</label>
+          <textarea id="post-content" required></textarea>
+        </div>
+        <div class="form-group">
+          <label>
+            <input type="checkbox" id="post-published" /> Publish Immediately
+          </label>
+        </div>
+        <button type="submit">Save Document</button>
+      </form>
+
+      <!-- 💡 ADDED: SECURE REGISTRATION PANEL FOR NEW ADMINS -->
+      <hr style="margin: 2rem 0; border: 0; border-top: 1px dashed #ccc" />
+
+      <h2>Register a New Administrator</h2>
+      <form id="register-form">
+        <div class="form-group">
+          <label>New Username</label>
+          <input type="text" id="reg-username" required />
+        </div>
+        <div class="form-group">
+          <label>New Email Address</label>
+          <input type="email" id="reg-email" required />
+        </div>
+        <div class="form-group">
+          <label>Account Password</label>
+          <input
+            type="password"
+            id="reg-password"
+            required
+            style="width: 100%; padding: 0.5rem; box-sizing: border-box"
+          />
+        </div>
+        <button type="submit" style="background: #0066cc">
+          Create Admin Account
+        </button>
+      </form>
+
+      <br /><br />
+      <button id="logout-btn" style="background: #cc0000">Sign Out</button>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
